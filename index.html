@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رتّل — تحفيظ القرآن للأطفال</title>
+<meta name="description" content="رتّل: تطبيق تحفيظ القرآن للأطفال. يسمّع ويكرّر ويتقدّم خطوة خطوة، من غير ما يحتاج إنترنت.">
+<meta name="theme-color" content="#12402F">
+<style>
+  :root{
+    --green:#12402F;
+    --gold:#A9801C;
+    --cream:#F8F3E7;
+    --ink:#2A2A24;
+    --muted:#6E6A5E;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Segoe UI","Noto Naskh Arabic","Traditional Arabic",Tahoma,Arial,sans-serif;
+    line-height:1.75;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  .wrap{
+    width:100%;
+    max-width:560px;
+    margin:0 auto;
+    padding:48px 22px 32px;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+  }
+  .mark{
+    width:104px;height:104px;
+    border-radius:26px;
+    background:var(--green);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 24px rgba(18,64,47,.18);
+    margin-bottom:26px;
+  }
+  .mark svg{width:62px;height:62px;display:block}
+  h1{
+    font-size:44px;
+    line-height:1.2;
+    margin:0 0 10px;
+    color:var(--green);
+    letter-spacing:.5px;
+  }
+  .rule{
+    width:64px;height:3px;
+    background:var(--gold);
+    border-radius:2px;
+    margin:0 auto 22px;
+    opacity:.85;
+  }
+  .lead{
+    font-size:19px;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .sub{
+    font-size:16px;
+    margin:0 0 34px;
+    color:var(--muted);
+  }
+  .btn{
+    display:inline-block;
+    background:var(--green);
+    color:#F8F3E7;
+    text-decoration:none;
+    font-size:19px;
+    font-weight:600;
+    padding:16px 46px;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(18,64,47,.22);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover,.btn:focus{
+    transform:translateY(-2px);
+    box-shadow:0 12px 26px rgba(18,64,47,.28);
+    outline:none;
+  }
+  .meta{
+    margin-top:18px;
+    font-size:14px;
+    color:var(--muted);
+  }
+  .meta span{color:var(--gold);font-weight:600}
+  footer{
+    text-align:center;
+    font-size:13px;
+    color:var(--muted);
+    padding:18px 16px 26px;
+  }
+  footer b{color:var(--green);font-weight:600}
+  @media (max-width:420px){
+    h1{font-size:36px}
+    .lead{font-size:17px}
+    .btn{display:block;padding:15px 20px}
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M40 14c0 9-4 15-11 19-4 2-8 3-12 3v6c6 0 11-1 16-4 9-5 14-13 14-24h-7z" fill="#A9801C"/>
+        <circle cx="45" cy="46" r="3.4" fill="#F8F3E7"/>
+      </svg>
+    </div>
+
+    <h1>رتّل</h1>
+    <div class="rule"></div>
+
+    <p class="lead">تحفيظ القرآن للأطفال بطريقة محبوبة: يسمّع، يكرّر، ويتقدّم خطوة خطوة.</p>
+    <p class="sub">مصمّم لطفل صغير يبدأ من أول سورة، ومن غير ما يحتاج إنترنت.</p>
+
+    <a class="btn" href="https://github.com/heshamnet28-dotcom/rtal-app/releases/latest">نزّل التطبيق</a>
+
+    <p class="meta">أندرويد 8 وأحدث · النسخة <span>1.0.1</span></p>
+  </main>
+
+  <footer>رتّل — تحفيظ القرآن للأطفال</footer>
+</body>
+</html>
