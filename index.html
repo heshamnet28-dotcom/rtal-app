@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>رتّل — تحفيظ القرآن للأطفال</title>
+<title>رتّل · تحفيظ القرآن للأطفال</title>
 <meta name="description" content="رتّل: تطبيق تحفيظ القرآن للأطفال. يسمّع ويكرّر ويتقدّم خطوة خطوة، من غير ما يحتاج إنترنت.">
 <meta name="theme-color" content="#12402F">
 <style>
@@ -121,11 +121,27 @@
     <p class="lead">تحفيظ القرآن للأطفال بطريقة محبوبة: يسمّع، يكرّر، ويتقدّم خطوة خطوة.</p>
     <p class="sub">مصمّم لطفل صغير يبدأ من أول سورة، ومن غير ما يحتاج إنترنت.</p>
 
-    <a class="btn" href="https://github.com/heshamnet28-dotcom/rtal-app/releases/latest">نزّل التطبيق</a>
+    <a class="btn" id="dl" href="https://github.com/heshamnet28-dotcom/rtal-app/releases/latest">نزّل التطبيق</a>
 
-    <p class="meta">أندرويد 8 وأحدث · النسخة <span>1.0.1</span></p>
+    <p class="meta" id="meta" hidden>أندرويد 8 وأحدث · النسخة <span id="ver"></span></p>
   </main>
 
-  <footer>رتّل — تحفيظ القرآن للأطفال</footer>
+  <footer>رتّل · تحفيظ القرآن للأطفال</footer>
+
+  <script>
+    (function () {
+      fetch('version.json', { cache: 'no-store' })
+        .then(function (r) { return r.json(); })
+        .then(function (v) {
+          if (!v) return;
+          if (v.versionName) {
+            document.getElementById('ver').textContent = v.versionName;
+            document.getElementById('meta').hidden = false;
+          }
+          if (v.url) { document.getElementById('dl').href = v.url; }
+        })
+        .catch(function () {});
+    })();
+  </script>
 </body>
 </html>
